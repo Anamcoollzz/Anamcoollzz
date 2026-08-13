@@ -19,13 +19,14 @@
 
 ## 🛠 Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1a2e?style=for-the-badge&logo=typescript&logoColor=e94560)
+![PHP](https://img.shields.io/badge/PHP-1a1a2e?style=for-the-badge&logo=php&logoColor=8892be)
+![Laravel](https://img.shields.io/badge/Laravel-1a1a2e?style=for-the-badge&logo=laravel&logoColor=ff2d20)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1a2e?style=for-the-badge&logo=typescript&logoColor=3178c6)
 ![Node.js](https://img.shields.io/badge/Node.js-1a1a2e?style=for-the-badge&logo=node.js&logoColor=0f9d58)
 ![React](https://img.shields.io/badge/React-1a1a2e?style=for-the-badge&logo=react&logoColor=61dafb)
-![Flutter](https://img.shields.io/badge/Flutter-1a1a2e?style=for-the-badge&logo=flutter&logoColor=02569b)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a2e?style=for-the-badge&logo=postgresql&logoColor=ff6b35)
-![Redis](https://img.shields.io/badge/Redis-1a1a2e?style=for-the-badge&logo=redis&logoColor=dc382d)
-![Docker](https://img.shields.io/badge/Docker-1a1a2e?style=for-the-badge&logo=docker&logoColor=f0db4f)
+![React Native](https://img.shields.io/badge/React_Native-1a1a2e?style=for-the-badge&logo=react&logoColor=61dafb)
+![MySQL](https://img.shields.io/badge/MySQL-1a1a2e?style=for-the-badge&logo=mysql&logoColor=4479a1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1a2e?style=for-the-badge&logo=postgresql&logoColor=4169e1)
 
 ---
 
@@ -45,12 +46,14 @@
 
 ## 📬 Reach Me
 
-[![Email](https://img.shields.io/badge/hairulanam21@gmail.com-1a1a2e?style=for-the-badge&logo=gmail&logoColor=e94560)](mailto:hairulanam21@gmail.com)
+[![Email](https://img.shields.io/badge/Email-1a1a2e?style=for-the-badge&logo=gmail&logoColor=e94560)](mailto:hairulanam21@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-1a1a2e?style=for-the-badge&logo=whatsapp&logoColor=0f9d58)](https://wa.me/6285322778935)
-[![GitHub](https://img.shields.io/badge/github.com/Anamcoollzz-1a1a2e?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/Anamcoollzz)
+[![GitHub](https://img.shields.io/badge/GitHub-1a1a2e?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/Anamcoollzz)
 
 ---
 
 <div align="center">
+
 <img src="https://komarev.com/ghpvc/?username=Anamcoollzz&color=e94560&style=flat-square&label=profile+views" />
+
 </div>
